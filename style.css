@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My Personal Webpage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Jason Lopez</h1>
+
+  <img src="portrait.jpg" alt="Photo of Jason Lopez" width="150">
+
+  <h2>About Me</h2>
+  <p>I’m a Sophomore student at CSUN studying Computer Information Technology. I’m interested in the IT field for a career. In my free time, I enjoy learning about the new technologies that are coming up.</p>
+
+  <h2>Education</h2>
+  <p>I am attending California State University Northridge. I am working towards a degree in Computer Information Technology.</p>
+
+  <h2>Work Experience</h2>
+  <p>I am currently a student trying to build my work experience.</p>
+
+  <h2>Interests</h2>
+  <p>A few hobbies I enjoy doing is working on my car, playing video games, and going out with friends.</p>
+
+  <h2>Courses This Semester</h2>
+  <table>
+    <tr>
+      <th>Course Name</th>
+      <th>  Credits</th>
+      <th>Days</th>
+    </tr>
+    <tr>
+      <td>IS 312</td>
+      <td>3.00</td>
+      <td>MoWe 1:00pm-2:15pm</td>
+    </tr>
+    <tr>
+      <td>CHS 245</td>
+      <td>3.00</td>
+      <td>We 2:30pm-3:45pm</td>
+    </tr>
+    <tr>
+      <td>CHS 260</td>
+      <td>3.00</td>
+      <td>Th 11:30pm-12:45pm</td>
+    </tr>
+    <tr>
+      <td>CIT 270</td>
+      <td>3.00</td>
+      <td>Fr 3:30pm-6:15pm</td>
+    </tr>
+    <tr>
+      <td>CIT 270L</td>
+      <td>1.00</td>
+      <td>Sa 12:30pm-3:15pm</td>
+    </tr>
+  </table>
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+  background-color: #f4f4f4;
+  color: #222;
+}
+
+img {
+  float: right;
+  margin: 10px;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  border: 1px solid #777;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #ddd;
+}
